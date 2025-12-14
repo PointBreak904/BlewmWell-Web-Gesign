@@ -1,0 +1,72 @@
+.main{
+  scroll-margin-top: 10rem; 
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.learnmore-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  padding: 0 5%;
+}
+
+.learnmore-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.12);
+  text-decoration: none;
+  color: #000;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  cursor: pointer;
+  margin-bottom: 1rem;
+}
+
+.learnmore-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.18);
+}
+
+.learnmore-img {
+  width: 100%;
+  height: 15rem;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+
+.learnmore-img-placeholder {
+  width: 100%;
+  background: #e5f6ff;
+  border-radius: 10px;
+}
+
+.learnmore-card h3 {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.learnmore-card p {
+  color: #444;
+  font-size: .95rem;
+}
+
+
+.learnmore-intro {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 40px auto;
+}
+
+.learnmore-intro h2 {
+  font-size: 2rem;
+  font-weight: 900;
+  color: #224888;
+}
+
+.learnmore-intro p {
+  font-size: 1rem;
+  color: #555;
+  padding: 0 1rem;
+}

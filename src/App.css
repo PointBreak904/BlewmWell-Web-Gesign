@@ -1,0 +1,43 @@
+/* Full screen splash screen */
+.splash-screen {
+  position: fixed;
+  inset: 0;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+/* Add fade-out dynamically */
+.splash-screen.fade-out {
+  animation: fadeOut 0.7s forwards;
+  opacity: 0.4;
+}
+
+/* Splash logo with scale and rotation */
+.splash-logo {
+width: 150px;
+height: auto;
+animation: scaleRotate 1.5s ease-in-out;
+}
+
+/* Combined scale and rotation animation */
+@keyframes scaleRotate {
+0% { transform: scale(0.5) rotate(0deg); opacity: 0; }
+50% { transform: scale(1.05) rotate(180deg); opacity: 1; }
+100% { transform: scale(1) rotate(360deg); opacity: 1; }
+}
+
+
+/* Optional scale-up animation */
+@keyframes scaleUp {
+  0% { transform: scale(0.5); opacity: 0; }
+  50% { transform: scale(1.05); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+/* Fade-out animation */
+@keyframes fadeOut {
+  to { opacity: 0; visibility: hidden; }
+}

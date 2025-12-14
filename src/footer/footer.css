@@ -1,0 +1,60 @@
+.footer{
+    bottom: 0;
+}
+
+.route{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 0 3rem;
+    box-shadow: 10px 0 10px 0 rgba(0,0,0,0.2);
+    list-style: none;
+}
+
+.route ul{
+    list-style: none;
+}
+
+.route img {
+    max-width: 12rem;
+}
+
+.copyright{
+    text-align: center;
+}
+
+.copyright p{
+    margin: 0;
+    padding: 1rem;
+}
+
+.logo-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    object-fit: contain;
+    height: auto;
+}
+
+
+@media (max-width: 900px) {
+    .route{
+        flex-direction: column;
+        align-items: start;
+        
+    }
+
+    .route li,  .route h1{
+        list-style: none;
+        text-align: left;
+        
+    }
+
+      .route ul{
+        padding: 0;
+      }
+
+    .contact-section{
+        text-align: center;
+    }
+}

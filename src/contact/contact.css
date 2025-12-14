@@ -1,0 +1,44 @@
+.contact-wrapper {
+  min-height: 50vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  text-align: center;
+
+  background-image: url('../assets/background.webp');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: scroll;
+  scroll-margin-top: 12rem; 
+}
+
+.contact-logo {
+  width: 180px;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.contact-email {
+  font-size: 1.2rem;
+  font-weight: 500;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.contact-socials {
+  display: flex;
+  gap: 25px;
+}
+
+.contact-icon {
+  font-size: 1.8rem;
+  color: #333;
+  transition: opacity 0.3s ease;
+}
+
+.contact-icon:hover {
+  opacity: 0.6;
+}
